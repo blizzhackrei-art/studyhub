@@ -1254,7 +1254,7 @@ class ThermalPrinter {
     push(this._text(this._divider('='))); push(CMD.LF);
     push(CMD.ALIGN_CENTER);
     if (data.footerNote) { push(this._text(data.footerNote)); push(CMD.LF); }
-    push(this._text('THIS DOCUMENT IS NOT VALID FOR CLAIM OF INPUT TAX. PLEAS ASK FOR SALES INVOICE. THANK YOU!')); push(CMD.LF);
+    
     push(CMD.FEED_3, CMD.CUT_PARTIAL);
 
     return new Uint8Array(bytes);
