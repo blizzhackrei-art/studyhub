@@ -284,7 +284,7 @@ class ThermalPrinter {
     if (data.shopAddress) { push(this._text(data.shopAddress)); push(CMD.LF); }
     if (data.shopPhone) { push(this._text('Tel: ' + data.shopPhone)); push(CMD.LF); }
     push(CMD.FEED_1, CMD.ALIGN_CENTER, CMD.BOLD_ON);
-    push(this._text('OFFICIAL RECEIPT'));
+    push(this._text('ORDER SLIP'));
     push(CMD.BOLD_OFF, CMD.LF);
     push(this._text(this._divider('='))); push(CMD.LF);
 
@@ -322,7 +322,7 @@ class ThermalPrinter {
     push(this._text(this._divider('='))); push(CMD.LF);
     push(CMD.ALIGN_CENTER);
     if (data.footerNote) { push(this._text(data.footerNote)); push(CMD.LF); }
-    push(this._text('Thank you for using StudyHub!')); push(CMD.LF);
+    push(this._text('THIS DOCUMENT IS NOT VALID FOR CLAIM OF INPUT TAX.')); push(CMD.LF);
     push(CMD.FEED_3, CMD.CUT_PARTIAL);
 
     return new Uint8Array(bytes);
