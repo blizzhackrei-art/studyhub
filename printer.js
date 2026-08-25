@@ -372,7 +372,7 @@ class ThermalPrinter {
     const push = (...b) => bytes.push(...b.flat());
 
     push(CMD.INIT, CMD.ALIGN_CENTER, CMD.BOLD_ON, CMD.DOUBLE_BOTH);
-    push(this._text('STUDYHUB')); push(CMD.LF);
+    push(this._text('TEST PRINT')); push(CMD.LF);
     push(CMD.NORMAL_SIZE, CMD.BOLD_OFF);
     push(this._text('Printer Test Page')); push(CMD.LF);
     push(this._text(this._divider('='))); push(CMD.LF);
